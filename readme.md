@@ -51,6 +51,11 @@ Preuve que l'attaque ne fonctionne plus avec étapes + capture d'écran
 
 ### Correctif implanté
 
-Description du correctif et lien vers le(s) commit(s).
+Changer le entré de formulaire afin de convertir les informations entré sous forme de brute par l'utilisation de paramêtre.
 
-Preuve que l'attaque ne fonctionne plus avec étapes + capture d'écran
+
+
+1. Ajouter du SQl à la création du compte.
+![Titre de l'image](./assets/Etape3-6)
+2. Afficher les information du compte.
+
