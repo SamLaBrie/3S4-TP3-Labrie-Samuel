@@ -2,10 +2,12 @@
 
 ## Attaque 1: BD fuitée et mots de passe
 
-1. Étape 1 + capture d'écran
-2. Étape 2 + capture d'écran
-3. etc.
-![Titre de l'image](./assets/Nmap.png)
+1. Ouvrir la base de donné fuitée
+![Titre de l'image](./assets/Etape1-1.png)
+2. Passé les code haché sur CrackStation
+![Titre de l'image](./assets/Etape1-2.png)
+3. Enregistrer les mots de passe trouver.
+
 
 ### Correctif implanté
 
@@ -16,9 +18,12 @@ Preuve que l'attaque ne fonctionne plus avec étapes + capture d'écran
 
 ## Attaque 2: BD fuitée et chiffrement
 
-1. Étape 1 + capture d'écran
-2. Étape 2 + capture d'écran
-3. etc.
+1. Ouvrir la base de donné fuitée
+![Titre de l'image](./assets/Etape1-1.png)
+2. Trouver une translation 1:1 pour les NAS chiffré
+![Titre de l'image](./assets/Etape2-1.png)
+3. Trouver la methode utiliser pour chiffer la NAS
+![Titre de l'image](./assets/Etape2-2.png)
 
 ### Correctif implanté
 
@@ -30,8 +35,9 @@ Preuve que l'attaque ne fonctionne plus avec étapes + capture d'écran
 
 ## Attaque 3: Injection SQL (version originale)
 
-1. Étape 1 + capture d'écran
-2. Étape 2 + capture d'écran
+1. Ouvrir l'application
+![Titre de l'image](./assets/Etape3-1.png)
+2. 
 3. etc.
 
 ### Correctif implanté
