@@ -3,6 +3,7 @@
 
 using System;
 using BCrypt.Net;
+using System.Security.Cryptography;
 
 
 namespace consoleApp
@@ -18,6 +19,8 @@ namespace consoleApp
                 result += t;
             }
             return result;
+
+
         }
 
         public static string Decrypter(string input)

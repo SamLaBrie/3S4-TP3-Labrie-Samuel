@@ -11,10 +11,14 @@
 
 ### Correctif implanté
 
-Description du correctif et lien vers le(s) commit(s).
+Installer BCrypt sur le program et changer la façon dont les mots de passe sont hacher. https://github.com/SamLaBrie/3S4-TP3-Labrie-Samuel
 
-Preuve que l'attaque ne fonctionne plus avec étapes + capture d'écran
-
+1. Créé un compte
+![Titre de l'image](./assets/Etape1-3.png)
+2. Voir le profil
+![Titre de l'image](./assets/Etape1-4.png)
+3. Passé le hache du mot de passe dans CrackStation
+![Titre de l'image](./assets/Etape1-5.png)
 
 ## Attaque 2: BD fuitée et chiffrement
 
